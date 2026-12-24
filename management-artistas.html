@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Management artistas | VP Group</title>
+  <meta name="description" content="Representación profesional para artistas y grupos musicales.">
+  <meta name="theme-color" content="#121212">
+  <link rel="preload" href="assets/fuentes/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/componentes.js"></script>
+</head>
+<body>
+  <vp-nav activa="management-artistas.html"></vp-nav>
+
+  <main>
+    <section class="hero hero--management">
+      <span class="foto__img"><img src="assets/img/hero-management.webp" alt="" fetchpriority="high" style="--x: 0; --y: 0; --w: 100%; --h: 100%"></span>
+      <h1 class="t-xl mayus"><span class="linea">Management</span> <span class="linea">artistas</span></h1>
+    </section>
+
+    <section class="que-es seccion">
+      <h2 class="t-m">¿Qué es el management musical?</h2>
+      <div class="t-cuerpo-l">
+        <p>Es la representación profesional que se encarga de guiar y desarrollar la carrera de un artista o grupo musical. Funcionamos como el enlace entre el talento creativo y las oportunidades profesionales.</p>
+        <p>Un manager actúa como asesor, estratega y representante: construye y mantiene la carrera del artista a largo plazo mientras protege sus intereses creativos y financieros.</p>
+        <p>Acompañamos y desarrollamos artistas. Si te interesa, sumate a nuestra cartera.</p>
+      </div>
+    </section>
+
+    <section class="ofrecemos seccion">
+      <h2 class="t-titulo">¿Qué ofrecemos?</h2>
+      <div class="filas">
+        <div><h3 class="t-m">Desarrollo de carrera</h3><p class="t-cuerpo-l">Planificación estratégica y branding personalizado para artistas.</p></div>
+        <div><h3 class="t-m">Negociación de contratos</h3><p class="t-cuerpo-l">Protegemos tus intereses creativos y financieros en cada acuerdo.</p></div>
+        <div><h3 class="t-m">Gestión de agenda</h3><p class="t-cuerpo-l">Organizamos fechas, giras y compromisos.</p></div>
+        <div><h3 class="t-m">Coordinación de equipos</h3><p class="t-cuerpo-l">Reunimos a las personas que tu proyecto necesita.</p></div>
+      </div>
+    </section>
+
+    <section class="consulta seccion">
+      <div class="consulta__texto">
+        <h2 class="t-m">¿Listo para impulsar tu carrera musical?</h2>
+        <p class="t-cuerpo-l tinta-suave">Contactanos hoy mismo para una consultoría gratuita y descubrí cómo podemos ayudar a desarrollar tu potencial artístico.</p>
+      </div>
+      <form class="formulario" data-formulario-consulta>
+        <label class="campo"><span>Nombre completo</span><input placeholder="Ingresá tu nombre completo" required autocomplete="name"></label>
+        <label class="campo"><span>Tu mail</span><input placeholder="nombre@mail.com" required type="email" autocomplete="email"></label>
+        <label class="campo"><span>¿Cuál es tu consulta?</span><textarea placeholder="Contanos sobre tu proyecto" required></textarea></label>
+        <button class="boton boton--dorado boton--ancho" type="submit"><span>Solicitar consulta gratuita</span></button>
+      </form>
+    </section>
+  </main>
+
+  <vp-footer></vp-footer>
+  <vp-modales></vp-modales>
+  <script src="js/sitio.js"></script>
+</body>
+</html>

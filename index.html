@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VP Group | Cada evento deja huella</title>
+  <meta name="description" content="Entradas para shows exclusivos y organización integral de eventos.">
+  <meta name="theme-color" content="#121212">
+  <link rel="preload" href="assets/fuentes/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/componentes.js"></script>
+</head>
+<body>
+  <vp-nav></vp-nav>
+
+  <main>
+    <section class="hero hero--home">
+      <span class="foto__img"><img src="assets/img/hero-home.webp" alt="" fetchpriority="high" style="--x: 0; --y: -2.78%; --w: 100%; --h: 109.26%"></span>
+      <h1 class="t-xl mayus"><span class="linea">Cada evento</span> <span class="linea">deja huella</span></h1>
+      <vp-buscador></vp-buscador>
+    </section>
+
+    <section class="cartel seccion">
+      <div class="cartel__titulo">
+        <h2 class="t-m">En cartel</h2>
+        <a class="boton boton--linea" href="eventos.html"><span>Ver todos los eventos</span></a>
+      </div>
+
+      <article class="ticket ticket--principal">
+        <a class="ticket__foto foto velo-cartel" href="eventos.html">
+          <span class="foto__img"><img src="assets/img/luis-miguel.jpg" alt="" loading="lazy" style="--x: 0; --y: -5.58%; --w: 100%; --h: 118.6%; --foco: 62% center"></span>
+          <h3 class="t-xl mayus">Luis Miguel</h3>
+          <p class="t-cuerpo-l">“Todo fue súper fácil y seguro. La confirmación llegó al instante.” Juan Cruz</p>
+        </a>
+        <div class="talon sobre-papel">
+          <div class="talon__fechas">
+            <a class="talon__fecha" href="comprar.html?funcion=18">
+              <span class="talon__dia"><span class="t-l">18</span><span class="t-subtitulo">oct 2025</span></span>
+              <span class="t-subtitulo">Estadio Ruca Che</span>
+              <span class="tinta-suave">Neuquén</span>
+            </a>
+            <img class="troquel" src="assets/iconos/troquel.svg" width="360" height="2" alt="">
+            <a class="talon__fecha" href="comprar.html?funcion=20">
+              <span class="talon__dia"><span class="t-l">20</span><span class="t-subtitulo">oct 2025</span></span>
+              <span class="t-subtitulo">Predio Ferial</span>
+              <span class="tinta-suave">Comodoro Rivadavia</span>
+            </a>
+          </div>
+          <a class="boton boton--dorado boton--ancho" href="comprar.html?funcion=18"><span>Comprar entradas</span></a>
+        </div>
+      </article>
+
+      <div class="dos">
+        <article class="ticket ticket--chico">
+          <a class="ticket__foto foto velo-cartel" href="eventos.html">
+            <span class="foto__img"><img src="assets/img/pavarotti.jpg" alt="" loading="lazy" style="--x: -12.28%; --y: 0; --w: 124.55%; --h: 100%; --foco: 48% center"></span>
+            <h3 class="t-l mayus"><span class="linea">Luciano</span> <span class="linea">Pavarotti</span></h3>
+          </a>
+          <div class="ticket__pie">
+            <p>“Comprar entradas en su plataforma fue muy sencillo y seguro.” Luis López</p>
+            <a class="boton boton--dorado" href="eventos.html"><span>Ver evento</span></a>
+          </div>
+        </article>
+        <article class="ticket ticket--chico">
+          <a class="ticket__foto foto velo-cartel" href="eventos.html">
+            <span class="foto__img"><img src="assets/img/bocelli.jpg" alt="" loading="lazy" style="--x: -23.85%; --y: 0; --w: 123.85%; --h: 100%; --foco: 78% center"></span>
+            <h3 class="t-l mayus"><span class="linea">Andrea</span> <span class="linea">Bocelli</span></h3>
+          </a>
+          <div class="ticket__pie">
+            <p>“Desde la confirmación hasta la organización, todo salió perfecto.” María Isabel</p>
+            <a class="boton boton--dorado" href="eventos.html"><span>Ver evento</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="beneficios seccion" aria-label="Beneficios">
+      <article class="beneficio">
+        <img src="assets/iconos/ticket.svg" width="72" height="72" alt="">
+        <div>
+          <h3 class="t-titulo">Entradas 100% digitales</h3>
+          <p class="t-cuerpo suave">Comprás online y recibís tu entrada con la confirmación, lista para usar desde el celular.</p>
+        </div>
+      </article>
+      <article class="beneficio">
+        <img src="assets/iconos/microfono.svg" width="72" height="72" alt="">
+        <div>
+          <h3 class="t-titulo">Shows exclusivos</h3>
+          <p class="t-cuerpo suave">Eventos únicos que solo podés conseguir en VP Group.</p>
+        </div>
+      </article>
+      <article class="beneficio">
+        <img src="assets/iconos/escudo.svg" width="72" height="72" alt="">
+        <div>
+          <h3 class="t-titulo">Compra segura</h3>
+          <p class="t-cuerpo suave">Pagos protegidos y con confirmación inmediata.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="quienes seccion">
+      <h2 class="t-m">Somos una empresa líder en la organización integral de eventos. Diseñamos experiencias exclusivas y memorables.</h2>
+      <div class="quienes__grilla">
+        <img class="quienes__estadio" src="assets/img/estadio.webp" width="1536" height="1024" alt="Estadio lleno durante un show nocturno" loading="lazy">
+        <div>
+          <img class="quienes__oficinas" src="assets/img/oficinas.webp" width="1536" height="864" alt="Edificio de oficinas iluminado de noche" loading="lazy">
+          <p class="t-cuerpo-l suave">Creemos que cada evento es una oportunidad para generar emociones y dejar huella. Con un enfoque profesional, creatividad y atención al detalle, transformamos ideas en realidades extraordinarias, asegurando que cada proyecto refleje excelencia y distinción.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tambien seccion" aria-label="También hacemos">
+      <div class="filas">
+        <a href="regalos-empresariales.html">
+          <h2 class="t-m">Regalos empresariales</h2>
+          <p class="t-cuerpo-l">Paquetes VIP y Deluxe para clientes, socios y colaboradores.</p>
+          <img src="assets/iconos/flecha-grande.svg" width="56" height="56" alt="">
+        </a>
+        <a href="management-artistas.html">
+          <h2 class="t-m">Management artistas</h2>
+          <p class="t-cuerpo-l">Representación profesional para artistas y grupos musicales.</p>
+          <img src="assets/iconos/flecha-grande.svg" width="56" height="56" alt="">
+        </a>
+        <a href="club-empresa-amigos.html">
+          <h2 class="t-m">Club Empresa Amigos</h2>
+          <p class="t-cuerpo-l">Sumá tu marca como sponsor de un show.</p>
+          <img src="assets/iconos/flecha-grande.svg" width="56" height="56" alt="">
+        </a>
+      </div>
+    </section>
+
+    <section class="faq seccion sobre-papel">
+      <h2 class="t-m"><span class="linea">Preguntas</span> <span class="linea">frecuentes</span></h2>
+      <div class="faq__lista">
+        <details open>
+          <summary class="t-subtitulo"><span>¿Cómo recibo mi entrada?</span></summary>
+          <p>Todas las entradas son digitales. Cuando se confirma el pago, la recibís al instante.</p>
+        </details>
+        <details>
+          <summary class="t-subtitulo"><span>¿Es seguro comprar en VP Group?</span></summary>
+          <p>Sí. Los pagos están protegidos y tienen confirmación inmediata.</p>
+        </details>
+        <details>
+          <summary class="t-subtitulo"><span>¿Qué medios de pago aceptan?</span></summary>
+          <p>Respuesta a completar por VP Group: medios de pago habilitados.</p>
+        </details>
+        <details>
+          <summary class="t-subtitulo"><span>¿Puedo cambiar o devolver mi entrada?</span></summary>
+          <p>Respuesta a completar por VP Group: política de cambios y devoluciones.</p>
+        </details>
+        <details>
+          <summary class="t-subtitulo"><span>¿Qué pasa si se reprograma el show?</span></summary>
+          <p>Respuesta a completar por VP Group: política de reprogramación.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <vp-footer></vp-footer>
+  <script src="js/sitio.js"></script>
+</body>
+</html>

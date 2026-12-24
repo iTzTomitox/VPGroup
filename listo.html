@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Listo, nos vemos ahí | VP Group</title>
+  <meta name="description" content="Tu compra está confirmada.">
+  <meta name="theme-color" content="#121212">
+  <link rel="preload" href="assets/fuentes/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/componentes.js"></script>
+</head>
+<body>
+  <vp-nav></vp-nav>
+
+  <main>
+    <div class="compra__encabezado">
+      <ol class="pasos">
+        <li class="hecho"><span><span>1</span><b>Elegí tu lugar</b></span></li>
+        <li class="hecho"><span><span>2</span><b>Pago</b></span></li>
+        <li class="hecho"><span><span>3</span><b>Validación</b></span></li>
+        <li aria-current="step"><span><span>4</span><b>Listo</b></span></li>
+      </ol>
+    </div>
+
+    <section class="listo seccion">
+      <h1 class="t-xl mayus"><span class="linea">Listo,</span> <span class="linea">nos vemos ahí</span></h1>
+      <article class="entrada">
+        <div class="entrada__foto foto"><span class="foto__img"><img src="assets/img/luis-miguel.jpg" alt="" fetchpriority="high" style="--x: -14.25%; --y: -1.08%; --w: 115%; --h: 121.53%; --foco: 66% center"></span></div>
+        <div class="entrada__datos">
+          <h2 class="t-m mayus">Luis Miguel</h2>
+          <dl>
+            <div><dt class="t-etiqueta tinta-suave">Fecha</dt><dd class="t-boton" data-compra="fecha">18 oct 2025</dd></div>
+            <div><dt class="t-etiqueta tinta-suave">Sede</dt><dd class="t-boton" data-compra="sede">Estadio Ruca Che, Neuquén</dd></div>
+            <div><dt class="t-etiqueta tinta-suave">Sector</dt><dd class="t-boton" data-compra="sector">Platea baja B3</dd></div>
+            <div><dt class="t-etiqueta tinta-suave">Entradas</dt><dd class="t-boton" data-compra="cantidad">2</dd></div>
+          </dl>
+        </div>
+        <div class="entrada__talon" aria-hidden="true"><i style="--b: 6"></i><i style="--b: 3"></i><i style="--b: 10"></i><i style="--b: 3"></i><i style="--b: 5"></i><i style="--b: 12"></i><i style="--b: 3"></i><i style="--b: 8"></i><i style="--b: 3"></i><i style="--b: 6"></i><i style="--b: 14"></i><i style="--b: 3"></i><i style="--b: 5"></i><i style="--b: 9"></i><i style="--b: 3"></i></div>
+      </article>
+      <div class="listo__cierre">
+        <p class="t-cuerpo-l suave">Te mandamos la entrada por mail. Mostrala desde el celular en el ingreso.</p>
+        <a class="boton boton--dorado" href="index.html" id="volver"><span>Volver al inicio</span></a>
+      </div>
+    </section>
+  </main>
+
+  <vp-footer></vp-footer>
+  <script src="js/sitio.js"></script>
+</body>
+</html>

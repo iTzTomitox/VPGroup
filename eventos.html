@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventos | VP Group</title>
+  <meta name="description" content="Cartelera de VP Group: Luis Miguel, Luciano Pavarotti y Andrea Bocelli.">
+  <meta name="theme-color" content="#121212">
+  <link rel="preload" href="assets/fuentes/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/componentes.js"></script>
+</head>
+<body>
+  <vp-nav activa="eventos.html"></vp-nav>
+
+  <main>
+    <section class="eventos__encabezado">
+      <h1 class="t-xl mayus">Eventos</h1>
+      <vp-buscador></vp-buscador>
+    </section>
+
+    <section class="cartelera seccion" id="cartelera" aria-label="Cartelera">
+      <article class="ticket ticket--ancho" data-evento="Luis Miguel">
+        <div class="ticket__foto foto">
+          <span class="foto__img"><img src="assets/img/luis-miguel.jpg" alt="" fetchpriority="high" style="--x: 0; --y: -12.42%; --w: 100%; --h: 177.63%; --foco: 62% center"></span>
+          <h2 class="t-xl mayus"><span class="linea">Luis</span> <span class="linea">Miguel</span></h2>
+        </div>
+        <div class="fechas">
+          <a class="fila-fecha" href="comprar.html?funcion=18" data-fecha="18 oct 2025" data-ciudad="Neuquén">
+            <span class="fila-fecha__fecha t-titulo">18 oct 2025</span>
+            <span class="fila-fecha__sede t-subtitulo">Estadio Ruca Che</span>
+            <span class="fila-fecha__ciudad suave">Neuquén</span>
+            <span class="boton boton--dorado"><span>Comprar</span></span>
+          </a>
+          <a class="fila-fecha" href="comprar.html?funcion=20" data-fecha="20 oct 2025" data-ciudad="Comodoro Rivadavia">
+            <span class="fila-fecha__fecha t-titulo">20 oct 2025</span>
+            <span class="fila-fecha__sede t-subtitulo">Predio Ferial</span>
+            <span class="fila-fecha__ciudad suave">Comodoro Rivadavia</span>
+            <span class="boton boton--dorado"><span>Comprar</span></span>
+          </a>
+          <p class="fechas__mas suave">Más ciudades y fechas a confirmar</p>
+        </div>
+      </article>
+
+      <article class="ticket ticket--confirmar" data-evento="Luciano Pavarotti">
+        <div class="ticket__foto foto">
+          <span class="foto__img"><img src="assets/img/pavarotti.jpg" alt="" loading="lazy" style="--x: 0; --y: -9.37%; --w: 100%; --h: 126.77%; --foco: 48% center"></span>
+          <h2 class="t-l mayus"><span class="linea">Luciano</span> <span class="linea">Pavarotti</span></h2>
+        </div>
+        <div class="talon sobre-papel">
+          <div>
+            <p class="t-titulo">Fecha a confirmar</p>
+            <p class="tinta-suave">Dejá tu mail y te avisamos cuando salgan las entradas a la venta.</p>
+          </div>
+          <button class="boton boton--dorado boton--ancho" type="button" data-modal="avisarme"><span>Avisarme</span></button>
+        </div>
+      </article>
+
+      <article class="ticket ticket--confirmar" data-evento="Andrea Bocelli">
+        <div class="ticket__foto foto">
+          <span class="foto__img"><img src="assets/img/bocelli.jpg" alt="" loading="lazy" style="--x: 0; --y: -6.87%; --w: 100%; --h: 127.5%; --foco: 78% center"></span>
+          <h2 class="t-l mayus"><span class="linea">Andrea</span> <span class="linea">Bocelli</span></h2>
+        </div>
+        <div class="talon sobre-papel">
+          <div>
+            <p class="t-titulo">Fecha a confirmar</p>
+            <p class="tinta-suave">Dejá tu mail y te avisamos cuando salgan las entradas a la venta.</p>
+          </div>
+          <button class="boton boton--dorado boton--ancho" type="button" data-modal="avisarme"><span>Avisarme</span></button>
+        </div>
+      </article>
+
+      <div class="cartelera__vacia" id="sin-resultados" role="status" hidden>
+        <p class="t-titulo">No encontramos shows con esa búsqueda</p>
+        <button class="boton boton--linea" type="button" id="limpiar-filtros"><span>Ver todos los eventos</span></button>
+      </div>
+
+      <div class="cartelera__mas">
+        <button class="boton boton--linea" type="button" data-modal="avisarme"><span>Ver más conciertos</span></button>
+      </div>
+    </section>
+  </main>
+
+  <vp-footer></vp-footer>
+  <vp-modales></vp-modales>
+  <script src="js/sitio.js"></script>
+</body>
+</html>
