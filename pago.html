@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pago | VP Group</title>
+  <meta name="description" content="Completá tus datos y elegí el medio de pago.">
+  <meta name="theme-color" content="#121212">
+  <link rel="preload" href="assets/fuentes/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/componentes.js"></script>
+</head>
+<body>
+  <vp-nav></vp-nav>
+
+  <main>
+    <section class="compra__encabezado">
+      <div class="evento">
+        <div class="evento__foto foto"><span class="foto__img"><img src="assets/img/luis-miguel.jpg" alt="" fetchpriority="high" style="--x: -47.5%; --y: -4.98%; --w: 150%; --h: 199.6%; --foco: 66% 20%"></span></div>
+        <div class="evento__datos">
+          <h1 class="t-l mayus">Luis Miguel</h1>
+          <div>
+            <p class="t-subtitulo" data-compra="fecha">18 oct 2025</p>
+            <p class="t-cuerpo suave" data-compra="sede">Estadio Ruca Che, Neuquén</p>
+          </div>
+        </div>
+      </div>
+      <ol class="pasos">
+        <li class="hecho"><a href="comprar.html"><span>1</span><b>Elegí tu lugar</b></a></li>
+        <li aria-current="step"><span><span>2</span><b>Pago</b></span></li>
+        <li><span><span>3</span><b>Validación</b></span></li>
+        <li><span><span>4</span><b>Listo</b></span></li>
+      </ol>
+    </section>
+
+    <section class="compra seccion">
+      <form class="pago__form formulario" id="form-pago">
+        <h2 class="t-titulo">Tus datos</h2>
+        <div class="formulario__fila">
+          <label class="campo"><span>Nombre y apellido</span><input placeholder="Como figura en tu DNI" required autocomplete="name"></label>
+          <label class="campo"><span>DNI</span><input placeholder="Sin puntos" required inputmode="numeric" pattern="[0-9]{7,8}" title="7 u 8 números, sin puntos"></label>
+        </div>
+        <div class="formulario__fila">
+          <label class="campo"><span>Mail</span><input placeholder="Acá te llega la entrada" required type="email" autocomplete="email"></label>
+          <label class="campo"><span>Teléfono</span><input placeholder="Con código de área" required type="tel" autocomplete="tel"></label>
+        </div>
+        <h2 class="t-titulo">Medio de pago</h2>
+        <div class="medios" role="radiogroup" aria-label="Medio de pago">
+          <label><input type="radio" name="medio" id="con-tarjeta" checked>Tarjeta de crédito o débito</label>
+          <label><input type="radio" name="medio">Mercado Pago</label>
+        </div>
+        <fieldset class="tarjeta" id="datos-tarjeta" aria-label="Datos de la tarjeta">
+          <label class="campo"><span>Número de tarjeta</span><input placeholder="0000 0000 0000 0000" required inputmode="numeric" autocomplete="cc-number" maxlength="23"></label>
+          <div class="formulario__fila">
+            <label class="campo"><span>Vencimiento</span><input placeholder="MM/AA" required inputmode="numeric" autocomplete="cc-exp" maxlength="5"></label>
+            <label class="campo"><span>Código de seguridad</span><input placeholder="3 o 4 dígitos" required inputmode="numeric" autocomplete="cc-csc" maxlength="4"></label>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="compra__panel">
+        <div class="resumen sobre-papel">
+          <div class="resumen__detalle">
+            <div class="entre">
+            <div class="resumen__sector">
+              <p class="t-subtitulo" data-compra="sector">Platea baja B3</p>
+              <p class="tinta-suave">Asientos contiguos</p>
+            </div>
+            </div>
+            <p class="entre"><span class="tinta-suave">Entradas × <span data-compra="cantidad">2</span></span><span>$ 00.000</span></p>
+            <p class="entre"><span class="tinta-suave">Cargo por servicio</span><span>$ 00.000</span></p>
+          </div>
+          <div class="resumen__total">
+            <p class="entre"><span class="t-subtitulo">Total</span><span class="t-titulo">$ 00.000</span></p>
+            <button class="boton boton--dorado boton--ancho" type="submit" form="form-pago"><span>Pagar</span></button>
+          </div>
+        </div>
+        <a class="boton boton--linea boton--ancho" href="comprar.html"><span>Cambiar de lugar</span></a>
+      </div>
+    </section>
+  </main>
+
+  <vp-footer></vp-footer>
+  <script src="js/sitio.js"></script>
+</body>
+</html>

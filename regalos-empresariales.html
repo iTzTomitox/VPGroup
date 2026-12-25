@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regalos empresariales | VP Group</title>
+  <meta name="description" content="Paquetes VIP y Deluxe para clientes, socios y colaboradores.">
+  <meta name="theme-color" content="#121212">
+  <link rel="preload" href="assets/fuentes/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fuentes/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/componentes.js"></script>
+</head>
+<body>
+  <vp-nav activa="regalos-empresariales.html"></vp-nav>
+
+  <main>
+    <div class="encabezado">
+      <h1 class="t-xl mayus regalos__titulo"><span class="linea">Regalos</span> <span class="linea">empresariales</span></h1>
+    </div>
+
+    <section class="propuesta seccion">
+      <div class="propuesta__texto">
+        <p class="t-titulo suave">Sorprendé a tus clientes, socios o colaboradores con experiencias únicas. Ofrecemos paquetes VIP y Deluxe con acceso a espectáculos de primer nivel, diseñados para fortalecer relaciones y dejar una impresión inolvidable.</p>
+        <button class="boton boton--dorado" type="button" data-modal="consulta"><span>Pedir una propuesta</span></button>
+      </div>
+      <img src="assets/img/regalos-vip.webp" width="1280" height="1600" alt="Afiche de Sunset Vibes, sábado 06.12.2025 a las 17 hs, con John Cosani, Antrim, Julieta Kühnle y Clehof">
+    </section>
+
+    <section class="incluye seccion">
+      <h2 class="t-m">Experiencias exclusivas que sorprenden y fidelizan.</h2>
+      <ul>
+        <li><img src="assets/iconos/ticket-60.svg" width="60" height="60" alt=""><h3 class="t-subtitulo">Entradas preferenciales</h3></li>
+        <li><img src="assets/iconos/estrella.svg" width="60" height="60" alt=""><h3 class="t-subtitulo">Experiencias exclusivas</h3></li>
+        <li><img src="assets/iconos/caja.svg" width="60" height="60" alt=""><h3 class="t-subtitulo">Paquetes personalizados</h3></li>
+        <li><img src="assets/iconos/copa.svg" width="60" height="60" alt=""><h3 class="t-subtitulo">Atención VIP</h3></li>
+      </ul>
+    </section>
+
+    <section class="paquetes dos seccion" aria-label="Paquetes">
+      <article class="paquete paquete--vip">
+        <h2 class="paquete__frente"><span class="t-subtitulo">Paquete</span><span class="t-xl">VIP</span></h2>
+        <div class="paquete__talon sobre-papel">
+          <p>Para agasajar a tus mejores clientes y socios.</p>
+          <button class="boton boton--tinta" type="button" data-modal="consulta"><span>Consultar</span></button>
+        </div>
+      </article>
+      <article class="paquete">
+        <h2 class="paquete__frente"><span class="t-subtitulo">Paquete</span><span class="t-xl">Deluxe</span></h2>
+        <div class="paquete__talon sobre-papel">
+          <p>Para reconocer a tu equipo con una noche distinta.</p>
+          <button class="boton boton--tinta" type="button" data-modal="consulta"><span>Consultar</span></button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <vp-footer></vp-footer>
+  <vp-modales></vp-modales>
+  <script src="js/sitio.js"></script>
+</body>
+</html>
