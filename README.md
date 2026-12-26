@@ -10,6 +10,6 @@ Sitio de VP Group. HTML, CSS y JavaScript sin dependencias ni compilación: se a
 
 ## Pendiente
 
-- Los formularios y el pago no están conectados: buscar `TODO backend` en `js/`.
+- Los formularios y el pago no están conectados: buscar `TODO backend` en `js/`. Mientras tanto, todas las páginas muestran un aviso de sitio de demostración.
 - Los precios (`$ 00.000`) y tres respuestas de preguntas frecuentes son textos provisorios del diseño.
 - Redes sociales, términos y privacidad todavía no tienen destino.

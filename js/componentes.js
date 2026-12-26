@@ -61,7 +61,8 @@ customElements.define("vp-footer", class extends HTMLElement {
           <p>Copyright © 2026 VP GROUP</p>
           <div><span>Términos de servicio</span><span>Política de privacidad</span></div>
         </div>
-      </footer>`;
+      </footer>
+      <p class="aviso sobre-papel" role="note"><strong>Sitio de demostración.</strong> No se venden entradas, no se cobra ni se envían datos. No ingreses datos reales.</p>`;
   }
 });
 
@@ -146,6 +147,7 @@ const modal = (id, titulo, bajada, campos, boton) => `
       </div>
       <p class="suave">${bajada}</p>
       ${campos}
+      <p class="t-etiqueta suave">Sitio de demostración: no se envía ningún dato.</p>
       <button class="boton boton--dorado boton--ancho" type="submit"><span>${boton}</span></button>
     </form>
   </dialog>`;
